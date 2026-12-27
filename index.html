@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slide Tiles</title>
+<style>
+  /* Quicksand SemiBold (SIL Open Font License), digits only. */
+  @font-face { font-family: Quicksand; font-weight: 600; src: url(data:font/woff2;base64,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) format("woff2"); }
+
+  :root { --bg: #faf7f2; --ink: #35333d; --soft: #6f6b75; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; min-height: 100dvh;
+    display: grid; place-content: center;
+    background: var(--bg); color: var(--ink);
+    font: 600 16px/1 Quicksand, ui-rounded, system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    border: 0; padding: 0; background: none; color: inherit; font: inherit;
+    cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  }
+  button:focus { outline: none; }
+
+  main { --size: min(100vw - 48px, 480px, 100vh - 136px); width: var(--size); }
+  #board {
+    --gap: calc(var(--size) * .024);
+    --cell: calc((var(--size) + var(--gap)) / var(--n)); /* one tile plus one gap */
+    position: relative; height: var(--size);
+  }
+
+  .tile {
+    position: absolute; top: 0; left: 0;
+    width: calc(var(--cell) - var(--gap)); height: calc(var(--cell) - var(--gap));
+    transform: translate(calc(var(--x) * var(--cell)), calc(var(--y) * var(--cell)));
+    transition: transform .15s ease-out;
+  }
+  .tile span {
+    display: grid; place-items: center; width: 100%; height: 100%;
+    border-radius: calc(var(--cell) * .17);
+    font-size: calc(var(--cell) * .34);
+    transition: background-color .5s;
+  }
+  .shuffling .tile { transition: transform .45s cubic-bezier(.3, 0, .2, 1); }
+  .solved .tile { cursor: default; }
+  .solved span { animation: ripple .7s calc(.15s + var(--d) * 70ms) ease-in-out; }
+  @keyframes ripple { 40% { filter: brightness(1.13); transform: scale(.94); } }
+
+  footer { display: flex; align-items: center; gap: 8px; height: 44px; margin-top: 28px; color: var(--soft); }
+  #status { margin-right: auto; font-size: 40px; color: var(--ink); }
+  footer button { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; transition: color .2s; }
+  footer button:last-child { margin-right: -10px; } /* lines the icon up with the board edge */
+  footer button:hover { color: var(--ink); }
+  footer svg { width: 24px; height: 24px; }
+  #palette i { width: 24px; height: 24px; border-radius: 50%; }
+  .unseen { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
+
+  .tile:focus-visible span, footer button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  @media (prefers-reduced-motion: reduce) { *, .shuffling .tile { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <div id="board"></div>
+  <footer>
+    <span id="status" role="status"></span>
+    <button id="palette" title="Change colors" aria-label="Change colors"><i></i></button>
+    <button id="grid" title="Change board size"></button>
+    <button id="shuffle" title="Shuffle" aria-label="Shuffle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 18h2.5a5 5 0 0 0 4-2l5-8a5 5 0 0 1 4-2H22M18 2l4 4-4 4M2 6h2.5a5 5 0 0 1 4 2l.6 1M13 15l.5 1a5 5 0 0 0 4 2H22M18 14l4 4-4 4"/>
+      </svg>
+    </button>
+  </footer>
+</main>
+<script>
+const PALETTES = [
+  ['#f09a8b', '#f6c79b', '#aecbab', '#8fb2d3'], // coral, peach, sage, dusty blue
+  ['#a5dcc3', '#92cbd8', '#9db6e4', '#c3b0e3'], // mint, blue, lavender
+  ['#ecd9b0', '#f5c19c', '#ee9f94', '#d692ab'], // sand, peach, rose
+]
+const $ = id => document.getElementById(id)
+const board = $('board')
+
+let n = 4, palette = 0, moves = 0, solved = false
+let cells = [] // cells[position] = tile number, 0 is the gap
+let tiles = [] // tiles[number] = its button
+
+// Color at t (0 to 1) along a palette.
+function colorAt(stops, t) {
+  const i = Math.min(Math.floor(t * (stops.length - 1)), stops.length - 2)
+  const f = t * (stops.length - 1) - i
+  const rgb = hex => [1, 3, 5].map(k => parseInt(hex.slice(k, k + 2), 16))
+  const a = rgb(stops[i]), b = rgb(stops[i + 1])
+  return `rgb(${a.map((v, k) => Math.round(v + (b[k] - v) * f))})`
+}
+
+function paint() {
+  const stops = PALETTES[palette]
+  for (let v = 1; v < n * n; v++) {
+    const row = Math.floor((v - 1) / n), col = (v - 1) % n
+    // Weighted slightly toward rows so no two tiles share a color.
+    tiles[v].firstChild.style.backgroundColor = colorAt(stops, (row * 1.1 + col * .9) / (2 * (n - 1)))
+  }
+  $('palette').firstChild.style.background = `linear-gradient(135deg, ${stops})`
+}
+
+function render() {
+  cells.forEach((v, i) => {
+    if (!v) return
+    const x = i % n, y = Math.floor(i / n), s = tiles[v].style
+    s.setProperty('--x', x); s.setProperty('--y', y); s.setProperty('--d', x + y)
+  })
+  board.classList.toggle('solved', solved)
+  // Only the number shows; the words are for screen readers.
+  $('status').innerHTML = `<span class="unseen">${solved ? 'solved in ' : ''}</span>${moves}<span class="unseen"> ${moves === 1 ? 'move' : 'moves'}</span>`
+}
+
+function shuffle() {
+  const isSolved = () => cells.every((v, i) => v === (i + 1) % (n * n))
+  do {
+    for (let i = n * n - 2; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [cells[i], cells[j]] = [cells[j], cells[i]]
+    }
+    // With the gap in the last corner, a board is solvable when its inversions are even.
+    let inversions = 0
+    for (let i = 0; i < n * n - 1; i++)
+      for (let j = i + 1; j < n * n - 1; j++) if (cells[i] > cells[j]) inversions++
+    if (inversions % 2) [cells[0], cells[1]] = [cells[1], cells[0]]
+  } while (isSolved())
+}
+
+function newGame() {
+  cells = Array.from({ length: n * n }, (_, i) => (i + 1) % (n * n))
+  shuffle()
+  moves = 0
+  solved = false
+  board.classList.add('shuffling')
+  render()
+}
+
+function build() {
+  board.style.setProperty('--n', n)
+  board.replaceChildren()
+  tiles = []
+  for (let v = 1; v < n * n; v++) {
+    const tile = tiles[v] = document.createElement('button')
+    tile.className = 'tile'
+    tile.innerHTML = `<span>${v}</span>`
+    tile.onclick = () => slide(cells.indexOf(v))
+    board.append(tile)
+  }
+  newGame()
+  // The size icon is a tiny n by n board.
+  const pitch = 22 / (n - .25)
+  $('grid').innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${cells.map((_, i) =>
+    `<rect x="${1 + i % n * pitch}" y="${1 + Math.floor(i / n) * pitch}" width="${pitch * .75}" height="${pitch * .75}" rx="${pitch * .2}"/>`).join('')}</svg>`
+  $('grid').setAttribute('aria-label', `Board size ${n} by ${n}, change`)
+  paint()
+}
+
+function slide(from) {
+  const gap = cells.indexOf(0)
+  const distance = Math.abs(from % n - gap % n) + Math.abs(Math.floor(from / n) - Math.floor(gap / n))
+  if (solved || distance !== 1) return
+  cells[gap] = cells[from]
+  cells[from] = 0
+  moves++
+  solved = cells.every((v, i) => v === (i + 1) % (n * n))
+  board.classList.remove('shuffling')
+  render()
+}
+
+// An arrow key pushes a tile in that direction, into the gap.
+addEventListener('keydown', e => {
+  const step = { ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]
+  if (!step || e.ctrlKey || e.metaKey || e.altKey) return
+  e.preventDefault()
+  const gap = cells.indexOf(0), x = gap % n + step[0], y = Math.floor(gap / n) + step[1]
+  if (x >= 0 && x < n && y >= 0 && y < n) slide(y * n + x)
+})
+
+// Clicking a button shouldn't focus it, or arrow keys would then outline it. Tab still does.
+document.onmousedown = e => e.preventDefault()
+
+$('shuffle').onclick = newGame
+$('palette').onclick = () => { palette = (palette + 1) % PALETTES.length; paint() }
+$('grid').onclick = () => { n = n === 5 ? 3 : n + 1; build() }
+
+build()
+</script>
+</body>
+</html>
