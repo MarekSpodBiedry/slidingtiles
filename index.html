@@ -43,7 +43,7 @@
     transition: background-color .5s;
   }
   .shuffling .tile { transition: transform .45s cubic-bezier(.3, 0, .2, 1); }
-  .solved .tile { cursor: default; }
+  .home span { background-color: #d0cdc9 !important; } /* tile in its right place; beats the inline palette color */
   .solved span { animation: ripple .7s calc(.15s + var(--d) * 70ms) ease-in-out; }
   @keyframes ripple { 40% { filter: brightness(1.13); transform: scale(.94); } }
 
@@ -111,6 +111,7 @@ function render() {
     if (!v) return
     const x = i % n, y = Math.floor(i / n), s = tiles[v].style
     s.setProperty('--x', x); s.setProperty('--y', y); s.setProperty('--d', x + y)
+    tiles[v].classList.toggle('home', v === i + 1)
   })
   board.classList.toggle('solved', solved)
   // Only the number shows; the words are for screen readers.
@@ -164,7 +165,7 @@ function build() {
 function slide(from) {
   const gap = cells.indexOf(0)
   const distance = Math.abs(from % n - gap % n) + Math.abs(Math.floor(from / n) - Math.floor(gap / n))
-  if (solved || distance !== 1) return
+  if (distance !== 1) return
   cells[gap] = cells[from]
   cells[from] = 0
   moves++
