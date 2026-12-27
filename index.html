@@ -100,7 +100,7 @@ function paint() {
   const stops = PALETTES[palette]
   for (let v = 1; v < n * n; v++) {
     const row = Math.floor((v - 1) / n), col = (v - 1) % n
-    // Weighted slightly toward rows so no two tiles share a color.
+    // Weighted slightly toward rows so tiles on the same diagonal differ.
     tiles[v].firstChild.style.backgroundColor = colorAt(stops, (row * 1.1 + col * .9) / (2 * (n - 1)))
   }
   $('palette').firstChild.style.background = `linear-gradient(135deg, ${stops})`
@@ -187,7 +187,7 @@ document.onmousedown = e => e.preventDefault()
 
 $('shuffle').onclick = newGame
 $('palette').onclick = () => { palette = (palette + 1) % PALETTES.length; paint() }
-$('grid').onclick = () => { n = n === 5 ? 3 : n + 1; build() }
+$('grid').onclick = () => { n = n === 7 ? 3 : n + 1; build() }
 
 build()
 </script>
